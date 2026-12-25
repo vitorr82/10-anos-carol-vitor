@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carol &amp; Vitor · 10 Anos — Rumo à China ou Japão</title>
+  <meta name="description" content="Renovação de votos — 10 anos de Carol e Vitor (27/12/2026). Lista de presentes via Pix para nossa grande viagem à China ou ao Japão." />
+  <meta property="og:title" content="Carol &amp; Vitor · 10 Anos — Rumo à China ou Japão" />
+  <meta property="og:description" content="Celebrando 10 anos juntos! Quem quiser nos presentear pode contribuir via Pix para a nossa grande viagem à China ou ao Japão." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-crest" aria-hidden="true">
+        <svg viewBox="0 0 180 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="90" cy="36" r="22" fill="#B83B3B" fill-opacity="0.14" stroke="#B83B3B" stroke-width="1.2" />
+          <path d="M22 58 L64 26 L88 46 L114 22 L158 58" stroke="#1B2A4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M56 32 L64 26 L72 32" stroke="#C59B5F" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M106 28 L114 22 L122 28" stroke="#C59B5F" stroke-width="1.4" stroke-linecap="round" />
+          <line x1="16" y1="64" x2="164" y2="64" stroke="#C59B5F" stroke-width="1" stroke-opacity="0.7" />
+        </svg>
+      </div>
+
+      <p class="eyebrow">Renovação de Votos · Bodas de Estanho</p>
+      <h1>Carol &amp; Vitor</h1>
+      <p class="hero-years">10 Anos Juntos</p>
+      <p class="hero-meta">27 de dezembro de 2026 · 16h · Casa Caju — Fortaleza</p>
+
+      <p class="hero-lead">
+        Nosso maior presente é comemorar esses 10 anos ao lado de quem amamos.
+        Como muitos amigos e familiares perguntaram sobre lista de presentes, resolvemos transformar
+        esse carinho no nosso próximo grande sonho: <strong>uma viagem inesquecível para a China ou para o Japão</strong>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#cotas" class="btn btn-primary">Escolher uma cota da viagem</a>
+        <a href="#pix-rapido" class="btn btn-secondary">Ir direto para o Pix</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="pix-rapido" class="section">
+      <div class="container">
+        <div class="pix-card">
+          <div class="pix-card-info">
+            <span class="badge">Taxa zero · Cai na hora</span>
+            <h2>Presenteie via Pix (qualquer valor)</h2>
+            <p class="muted">
+              Você pode escolher uma das cotas divertidas abaixo ou digitar qualquer valor aqui mesmo —
+              o QR Code e o Pix Copia e Cola atualizam na hora.
+            </p>
+
+            <div class="pix-details">
+              <div class="detail-row">
+                <span class="detail-label">Chave Pix (e-mail)</span>
+                <div class="detail-value-row">
+                  <code id="pix-key-text">acarolinegondim@gmail.com</code>
+                  <button type="button" class="btn-chip" id="copy-key-btn">Copiar chave</button>
+                </div>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Titular</span>
+                <span class="detail-value">Ana Caroline Gondim de Castro e Silva</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Cidade</span>
+                <span class="detail-value">Vila Velha — ES</span>
+              </div>
+            </div>
+
+            <div class="custom-amount">
+              <label for="custom-amount-input">Valor opcional (deixe em branco para valor livre no app do banco):</label>
+              <div class="amount-input-group">
+                <span class="currency-prefix">R$</span>
+                <input
+                  id="custom-amount-input"
+                  type="number"
+                  min="1"
+                  step="1"
+                  inputmode="decimal"
+                  placeholder="Ex.: 250"
+                />
+                <button type="button" class="btn btn-primary btn-sm" id="copy-brcode-btn">Copiar Pix Copia e Cola</button>
+              </div>
+              <p class="copy-feedback" id="main-copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="pix-card-qr">
+            <div class="qr-frame" id="main-qr-box" aria-label="QR Code Pix para Carol e Vitor"></div>
+            <p class="qr-caption" id="main-qr-caption">QR Code Pix · Valor livre</p>
+            <p class="qr-hint">Aponte a câmera do app do seu banco</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cotas" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Rumo ao Oriente</p>
+          <h2>Cotas simbólicas da nossa viagem</h2>
+          <p class="muted">
+            Escolha uma experiência simbólica para brindar conosco a nossa ida à China ou ao Japão.
+            Ao clicar, abrimos o QR Code e o Pix Copia e Cola já preenchidos com o valor.
+          </p>
+        </div>
+
+        <div class="gifts-grid" id="gifts-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Carol &amp; Vitor · 2016 — 2026</p>
+      <p class="muted">Obrigado por fazer parte da nossa história. Nos vemos no domingo no Casa Caju!</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="gift-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Fechar">&times;</button>
+      <div class="modal-icon" id="modal-icon" aria-hidden="true"></div>
+      <p class="eyebrow">Cota selecionada</p>
+      <h3 id="modal-title"></h3>
+      <p class="modal-price" id="modal-price"></p>
+      <p class="muted modal-desc" id="modal-desc"></p>
+
+      <div class="qr-frame modal-qr" id="modal-qr-box" aria-label="QR Code Pix da cota selecionada"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modal-copy-brcode">Copiar Pix Copia e Cola</button>
+        <button type="button" class="btn btn-secondary" id="modal-copy-key">Copiar chave Pix (e-mail)</button>
+      </div>
+      <p class="copy-feedback" id="modal-copy-feedback" role="status" aria-live="polite"></p>
+      <p class="modal-footnote">
+        Titular: <strong>Ana Caroline Gondim de Castro e Silva</strong> · Chave: <code>acarolinegondim@gmail.com</code>
+      </p>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
