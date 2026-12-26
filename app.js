@@ -383,7 +383,7 @@
         }
       }
     }
-    return `<svg viewBox="0 0 ${total} ${total}" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><rect width="${total}" height="${total}" fill="#ffffff"/><path d="${d}" fill="#1b2a4a"/></svg>`;
+    return `<svg viewBox="0 0 ${total} ${total}" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><rect width="${total}" height="${total}" fill="#ffffff"/><path d="${d}" fill="#1b365d"/></svg>`;
   }
 
   // --- UI Helpers ---
@@ -479,11 +479,15 @@
     activeGift = null;
   }
 
-  for (const gift of GIFTS) {
+  const KANJI_NUMS = ["一", "二", "三", "四", "五", "六", "七", "八"];
+  GIFTS.forEach((gift, idx) => {
     const card = document.createElement("article");
     card.className = "gift-card";
     card.innerHTML = `
-      <div class="gift-emoji" aria-hidden="true">${gift.emoji}</div>
+      <div class="gift-top">
+        <div class="gift-emoji" aria-hidden="true">${gift.emoji}</div>
+        <span class="gift-kanji" aria-hidden="true">${KANJI_NUMS[idx] || ""}</span>
+      </div>
       <h3>${gift.title}</h3>
       <p class="gift-desc">${gift.desc}</p>
       <p class="gift-price">${formatBRL(gift.amount)}</p>
@@ -491,7 +495,7 @@
     `;
     card.querySelector("button").addEventListener("click", () => openGiftModal(gift));
     grid.appendChild(card);
-  }
+  });
 
   document.getElementById("modal-close-btn").addEventListener("click", closeGiftModal);
   modalBackdrop.addEventListener("click", (e) => {
